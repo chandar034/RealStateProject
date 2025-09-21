@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|C:\\Users\\DELL\\source\\repos\\demo\\demo\\residenters.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|solutionrelative:demo\\residenters.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|C:\\Users\\DELL\\source\\repos\\demo\\demo\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|solutionrelative:demo\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|C:\\Users\\DELL\\source\\repos\\demo\\demo\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EFE2CA04-076C-4403-AA10-881E55936368}|demo\\demo.csproj|solutionrelative:demo\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Residenters.aspx",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\Residenters.aspx",
+              "RelativeDocumentMoniker": "demo\\Residenters.aspx",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\Residenters.aspx",
+              "RelativeToolTip": "demo\\Residenters.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-21T07:34:27.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "home.aspx",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\home.aspx",
+              "RelativeDocumentMoniker": "demo\\home.aspx",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\home.aspx",
+              "RelativeToolTip": "demo\\home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-21T08:51:13.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adminlogin.aspx",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\Adminlogin.aspx",
+              "RelativeDocumentMoniker": "demo\\Adminlogin.aspx",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\demo\\demo\\Adminlogin.aspx",
+              "RelativeToolTip": "demo\\Adminlogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-10T05:50:07.196Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
